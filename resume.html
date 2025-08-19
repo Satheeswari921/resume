@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <body style="background-color:rgb(219, 39, 174);"></body>
+  <title>Satheeswari R — Resume</title>
+</head>
+<body>
+  <!-- Header with name and professional title -->
+  <header>
+    <h1>Satheeswari R</h1>
+    <p><strong>Front-End Developer & Computer Science Student</strong></p>
+    
+    <!-- Simple navigation to jump to sections -->
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content wrapped in <main> with semantic sections -->
+  <main>
+    <!-- Profile / About Me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <!-- Profile image using <img> tag (update src to your real image path) -->
+      <img src="profile.jpeg" alt="Portrait of Satheeswari R" width="160" />
+      <p>
+        I am a passionate web technology student interested in building accessible,
+        user-friendly websites. I enjoy translating ideas into simple, working
+        web pages using HTML.
+      </p>
+      <p>
+        My current goals are to strengthen my front-end foundations and contribute
+        to projects that make a positive impact. I value clarity, collaboration,
+        and continuous learning.
+      </p>
+    </section>
+
+    <!-- Technical Skills as an unordered list -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>HTML5 </li>
+        <li>CSS (Basics)</li>
+        <li>Git & GitHub</li>
+        <li>Ui/Ux</li>
+      </ul>
+    </section>
+
+    <!-- Education in a table -->
+    <section id="education">
+      <h2>Educational Qualifications</h2>
+      <table border="1" cellpadding="6" cellspacing="0">
+        <caption>Academic Record</caption>
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Major</th>
+            <th>Year</th>
+            <th>Percentage / CGPA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>M.Tech</td>
+            <td>Sri Sairam Engineering College</td>
+            <td>Computer Science</td>
+            <td>2023–2028</td>
+            <td>7.7 CGPA</td>
+          </tr>
+          <tr>
+            <td>Class XII</td>
+            <td>Higher Secondary School</td>
+            <td>Computer Science</td>
+            <td>2023</td>
+            <td>90%</td>
+          </tr>
+          <tr>
+            <td>Class X</td>
+            <td>Primary School</td>
+            <td>State Board </td>
+            <td>2021</td>
+            <td>92%</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Links to GitHub, LinkedIn -->
+    <section id="links">
+      <h2>Online Profiles</h2>
+      <p>
+        <a href="https://github.com/Satheeswari808" target="_blank">GitHub</a> |
+        <a href="https://www.linkedin.com/in/satheeswari-r-7b4477295?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a> 
+      </p>
+    </section>
+
+    <!-- Simple contact form (HTML-only) -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <!-- Using mailto allows an HTML-only form to open the user's email client. Replace the email with yours. -->
+      <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+        <p>
+          <label for="name">Name:</label><br />
+          <input type="text" id="name" name="name" required />
+        </p>
+        <p>
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" required />
+        </p>
+        <p>
+          <label for="message">Message:</label><br />
+          <textarea id="message" name="message" rows="5" cols="30" required></textarea>
+        </p>
+        <p>
+          <button type="submit">Send</button>
+        </p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
